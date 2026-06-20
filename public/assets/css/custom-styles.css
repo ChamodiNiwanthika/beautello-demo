@@ -1,0 +1,141 @@
+.center-icons {
+    text-align: center;
+}
+
+.icon-link {
+    display: inline-block;
+}
+
+.icon {
+    color: blue !important;
+}
+
+.align {
+    margin-right: 11.5px !important;
+}
+
+.pass {
+    background-color: white !important;
+    border-left: none !important;
+    border-radius: 0 3px 3px 0 !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    border: 1px solid #fd7e14 !important;
+    background: linear-gradient(to bottom, #ff5500 0%, #f77101 100%) !important;
+}
+
+.button-icon {
+    border-bottom-right-radius: 0.25rem;
+    border-left: 0;
+    border-top-right-radius: 0.25rem;
+    color: #777;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.btn-extra-small {
+    padding: 0.15rem 0.3rem;
+    font-size: 0.65rem;
+    line-height: 1.1;
+}
+
+[class*=sidebar-dark-] {
+    background-color: #000000 !important;
+}
+
+.sidebar-dark-primary .nav-sidebar>.nav-item>.nav-link.active,
+.sidebar-light-primary .nav-sidebar>.nav-item>.nav-link.active {
+    background-color: #ff5700 !important;
+}
+
+.font-weight {
+    font-weight: 700 !important;
+}
+
+.margin {
+    margin-right: 0.6px !important;
+}
+
+.register-box {
+    max-width: 800px !important;
+    width: 100% !important;
+}
+
+.star {
+    cursor: pointer;
+    color: #ccc;
+    font-size: 2em;
+}
+
+.star.selected {
+    color: #ffcc00;
+}
+
+.main {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    border-top: 15px;
+}
+
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-left {
+    flex: 1;
+}
+
+.footer-center {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-right {
+    flex: 1;
+    text-align: right;
+}
+
+.footer-title {
+    font-weight: bold;
+}
+
+.footer-address {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.social-media {
+    list-style-type: none;
+    padding: 0;
+}
+
+.social-media li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.social-media a {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-media a:hover {
+    color: #1e90ff;
+}
+
+.log {
+    align-items: center;
+    background-color: #e9ecef;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    height: 100vh;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
